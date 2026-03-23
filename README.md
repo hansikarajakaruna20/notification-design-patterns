@@ -48,7 +48,4 @@ Same instance? true
 [SMS]   Your OTP is 847201
 ```
 
-## Module Details
-- **Module:** ICT431-2 Object Oriented Design Patterns and Principals
-- **University:** Uva Wellassa University
-- **Assignment Weight:** 40%
+
